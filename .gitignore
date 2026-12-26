@@ -1,0 +1,29 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local data (if you add SQLite history later)
+chat_history.db
+chat_history.db-journal
+chat_history.db-wal
+chat_history.db-shm
+*.sqlite3
+
+# Editors / OS / logs
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
