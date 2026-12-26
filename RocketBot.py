@@ -62,6 +62,7 @@ if input_text:
                 "history": history_text,
                 "question": input_text
         })
+            
     except Exception as e:
         st.session_state.history.pop()
         st.error(f"LLM request failed: {e}")
